@@ -6,9 +6,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class Test4branchApplication {
 
-	public static void main(String[] args) {
+public static void main(String[] args) {
 int x = 100;
-		SpringApplication.run(Test4branchApplication.class, args);
+SpringApplication.run(Test4branchApplication.class, args);
 	}
 
 }
